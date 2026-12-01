@@ -6,7 +6,7 @@ Joy
 Liel
 ```
 
-A two-person engineering team. We design, build and ship software end to end: architecture, implementation, testing and release.
+A two-person developer team. We design, build and ship software end to end: architecture, implementation, testing and release.
 
 ## Team
 
