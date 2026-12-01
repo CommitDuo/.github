@@ -1,49 +1,40 @@
-<div align="center">
+# CommitDuo
 
-# 💞 CommitDuo
+```text
+$ git log --oneline --format="%an" | sort -u
+Joy
+Liel
+```
 
-**Two developers, one codebase.**
-A home for the projects **Joy** and **Liel** plan, build and ship together.
+A two-person engineering team. We design, build and ship software end to end: architecture, implementation, testing and release.
 
-</div>
+## Team
 
----
-
-## 👋 About us
-
-CommitDuo is where we turn ideas into working software as a team: from the first sketch to development to a finished, released app.
-
-| | Name | GitHub |
+| Member | GitHub | Focus |
 |---|---|---|
-| 🌸 | **Joy** | [@joyncode](https://github.com/joyncode) |
-| 🌊 | **Liel** | _coming soon_ |
+| Joy | [@joyncode](https://github.com/joyncode) | TBD |
+| Liel | TBD | TBD |
 
-## 🚀 Projects
+## Projects
 
-| Project | What it is | Status |
-|---|---|---|
-| **SyncWave** | An Android app for shared music listening | 🛠️ In development |
+| Repository | Description | Stack | Status |
+|---|---|---|---|
+| SyncWave | Android app for synchronized audio playback and shared listening | Kotlin, Media3 ExoPlayer, NewPipe Extractor | `in development` |
 
-_More to come._
+## Workflow
 
-## 🛠️ How we work
+```text
+issue  →  feature/<name>  →  pull request  →  review  →  main  →  release
+```
 
-- **Plan together:** ideas and tasks live in Issues and Projects.
-- **Build in branches:** every feature gets its own branch.
-- **Review each other:** changes go through a pull request before merging to `main`.
-- **Ship and learn:** release, gather feedback, improve.
+- **Issues** track every feature, bug and task.
+- **Branches** isolate work. Nothing is committed directly to `main`.
+- **Pull requests** require a review from the other member before merging.
+- **Releases** are tagged with semantic versions (`vMAJOR.MINOR.PATCH`).
 
-## 🧰 Tech we use
+## Stack
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-34A853?style=flat&logo=android&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-<div align="center">
-
-_Made with ❤️ and a lot of commits by Joy & Liel._
-
-</div>
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
