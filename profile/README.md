@@ -13,7 +13,7 @@ A two-person engineering team. We design, build and ship software end to end: ar
 | Member | GitHub | Focus |
 |---|---|---|
 | Joy | [@joyncode](https://github.com/joyncode) | TBD |
-| Liel | TBD | TBD |
+| Liel | [@LielBacalso](https://github.com/LielBacalso) | TBD |
 
 ## Projects
 
