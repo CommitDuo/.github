@@ -19,7 +19,7 @@ A two-person engineering team. We design, build and ship software end to end: ar
 
 | Repository | Description | Stack | Status |
 |---|---|---|---|
-| SyncWave | Android app for synchronized audio playback and shared listening | Kotlin, Media3 ExoPlayer, NewPipe Extractor | `in development` |
+| [SyncWave](https://github.com/CommitDuo/SyncWave) (private) | Android app for synchronized audio playback and shared listening | Kotlin, Media3 ExoPlayer, NewPipe Extractor | `in development` |
 
 ## Workflow
 
