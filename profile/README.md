@@ -20,6 +20,7 @@ A two-person developer team. We design, build and ship software end to end: arch
 | Repository | Description | Stack | Status |
 |---|---|---|---|
 | [SyncWave](https://github.com/CommitDuo/SyncWave) (private) | Android app for synchronized audio playback and shared listening | Kotlin, Media3 ExoPlayer, NewPipe Extractor | `in development` |
+| [ShopWise](https://github.com/CommitDuo/ShopWise) (private) | Android app that compares Shopee and Pinduoduo prices in one search | Kotlin, Jetpack Compose, WebView, MediaPipe | `in development` |
 
 ## Workflow
 
